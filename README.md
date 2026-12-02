@@ -88,5 +88,3 @@ UI 规范见 [`docs/UI_FI.md`](docs/UI_FI.md)，架构说明见 [`Welcome.md`](W
 
 OneLauncher 与 Mojang、Microsoft 或 Minecraft 官方没有从属关系。更多法律信息见 [`Terms_of_Service.md`](Terms_of_Service.md) 和 [`Privacy_Policy.md`](Privacy_Policy.md)。
 
-欢迎联系作者讨论问题或提交 Issue：QQ `1826379500`。
-欢迎添加启动器和服务器交流群 QQ `897655022`
